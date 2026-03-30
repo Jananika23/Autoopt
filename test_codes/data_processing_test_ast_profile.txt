@@ -1,0 +1,18 @@
+         6667019 function calls in 2.831 seconds
+
+   Ordered by: cumulative time
+   List reduced from 148 to 10 due to restriction <10>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    2.831    2.831 <frozen runpy>:262(run_path)
+        2    0.000    0.000    2.830    1.415 {built-in method builtins.exec}
+        1    0.000    0.000    2.829    2.829 <frozen runpy>:91(_run_module_code)
+        1    0.000    0.000    2.829    2.829 <frozen runpy>:65(_run_code)
+        1    2.487    2.487    2.829    2.829 /Users/jaswanthss/autoopt/test_codes/data_processing_test_ast.py:1(<module>)
+  6666670    0.277    0.000    0.277    0.000 {method 'append' of 'list' objects}
+        1    0.065    0.065    0.065    0.065 {built-in method builtins.sum}
+        1    0.000    0.000    0.002    0.002 <frozen importlib._bootstrap>:1360(_find_and_load)
+        1    0.000    0.000    0.001    0.001 <frozen importlib._bootstrap>:1308(_find_and_load_unlocked)
+        1    0.000    0.000    0.001    0.001 <frozen importlib._bootstrap>:914(_load_unlocked)
+
+
